@@ -1,0 +1,17 @@
+[project]
+name = "project-phoenix"
+version = "0.1.0"
+description = "The resurrection and consolidation of the bZd digital ecosystem."
+authors = [
+    {name = "billy Z duke"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "wagtail (>=7.2.1,<8.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
